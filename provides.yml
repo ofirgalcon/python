@@ -1,4 +1,3 @@
-icon: fa-python
 client_tabs:
     python:
         view: python_tab
